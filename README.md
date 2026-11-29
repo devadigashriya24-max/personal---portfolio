@@ -1,144 +1,63 @@
-# ✦ Shriya Devadiga — Personal Portfolio
+# Shriya Devadiga — Personal Portfolio
 
-### AI & ML Engineering Student · React Developer · Builder
+A React portfolio with a blush-pink editorial visual identity, responsive layouts, lightweight motion and a featured project showcase.
 
-Welcome to my personal portfolio.
+## Run locally
 
-This portfolio showcases my journey as a **Bachelor of Engineering student in Artificial Intelligence & Machine Learning**, along with the projects I've built while learning software development, AI, and modern web technologies.
+```bash
+npm install
+npm start
+```
 
----
+Create a production build with `npm run build`.
 
-## 🌐 Live Portfolio
+## Featured work
 
-**Visit my portfolio:**
-https://personal-portfolio-b57v3zq6q-devadigashriya24-max.vercel.app/
+### 01 — ThermalGuard AI
+An AI-powered platform for detecting and classifying industrial fires and persistent thermal sources using satellite data.
 
----
+**Technologies:** React, Python, Flask, NASA FIRMS, OpenStreetMap, Leaflet  
+**GitHub:** https://github.com/devadigashriya24-max/Thermalguard-ai  
+**Frontend Demo:** https://thermalguard-ai-indol.vercel.app/
 
-## 👩‍💻 About Me
+### 02 — MONSOON-X / NEXUS AI
+A rainfall intelligence concept bringing weather data analysis, forecasting experiments and risk insights into one interface.
 
-I'm **Shriya Devadiga**, a 3rd-year Artificial Intelligence & Machine Learning engineering student interested in building practical software solutions.
+**GitHub:** https://github.com/devadigashriya24-max/monsoon-nexus-ai  
+**Frontend Demo:** https://monsoon-x.vercel.app/
 
-I enjoy turning ideas into working projects and continuously improving my skills through:
+### 03 — CONVEXA
+An AI-powered communication workspace designed to turn unstructured conversations into actionable tasks, decisions, follow-ups and risk insights.
 
-* AI & Machine Learning
-* React development
-* Python
-* JavaScript
-* Full-stack project development
-* Hackathons and real-world problem solving
+**GitHub:** https://github.com/devadigashriya24-max/CONVEXA  
+**Frontend Demo:** https://convexa-snowy.vercel.app/
 
----
+### 04 — CITYGUARD AI
+Project listing pending repository README and source review. The portfolio links to the repository without guessing its description or technology stack.
 
-## 🚀 Featured Projects
+**GitHub:** https://github.com/devadigashriya24-max/CityGuardAI
 
-### 🔥 ThermalGuard AI
+### 05 — One Piece Webpage
+An anime-inspired web experience with themed sections, navigation and an interactive game.
 
-AI-powered detection and classification of industrial fires and persistent thermal sources using satellite data.
+**GitHub:** https://github.com/devadigashriya24-max/one-piece-webpage  
+**Frontend Demo:** https://one-piece-webpage-2dcodw7x3-devadigashriya24-max.vercel.app/
 
-**Tech:** React · Python · Flask · NASA FIRMS · OpenStreetMap · Leaflet
+### 06 — Rock Paper Scissors
+A playful browser game exploring interactive choices, game logic and dynamic score updates.
 
-**GitHub:**
-https://github.com/devadigashriya24-max/Thermalguard-ai
+**GitHub:** https://github.com/devadigashriya24-max/rock-paper-scissors  
+**Frontend Demo:** https://rock-paper-scissors-dwk0r2c4k-devadigashriya24-max.vercel.app/
 
----
+## Deployment note
 
-### 🧠 CONVEXA
+Vercel links in this portfolio are **frontend demos** for exploring the interface. Backend services are not connected in those demo deployments. CityGuard AI currently has no deployment link listed.
 
-An intelligent project communication assistant that converts unstructured communication into tasks, follow-ups, decisions, and risks.
+## Design and accessibility
 
-**Tech:** React · Python · Flask · NLP
-
-**GitHub:**
-https://github.com/devadigashriya24-max/CONVEXA
-
----
-
-### 🎨 One Piece Web Page
-
-A React-based themed web page created while learning component-based frontend development.
-
-**Tech:** React · JavaScript · HTML · CSS
-
-**GitHub:**
-https://github.com/devadigashriya24-max/one-piece-webpage
-
----
-
-### ✊ Rock Paper Scissors
-
-An interactive browser game built to practice React state management and user interaction.
-
-**Tech:** React · JavaScript · CSS
-
-**GitHub:**
-https://github.com/devadigashriya24-max/rock-paper-scissors
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-* Python
-* JavaScript
-* HTML
-* CSS
-* SQL
-
-### Frameworks & Libraries
-
-* React
-* Flask
-* Leaflet
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Vercel
-
-### Currently Exploring
-
-* Artificial Intelligence
-* Machine Learning
-* Natural Language Processing
-* Full-stack development
-* Data-driven applications
-
----
-
-## 🎯 What I Like Building
-
-I enjoy working on projects that combine **technology with real-world problems**.
-
-My current focus is on building applications that are:
-
-* Practical
-* User-focused
-* Data-driven
-* Interactive
-* Easy to understand and use
-
----
-
-## 📈 My Learning Journey
-
-I'm continuously learning by building projects rather than only studying concepts.
-
-From small React applications to AI-powered systems, each project helps me understand something new and improve my development skills.
-
----
-
-## 📫 Connect With Me
-
-**GitHub:**
-https://github.com/devadigashriya24-max
-
-**Portfolio:**
-https://personal-portfolio-b57v3zq6q-devadigashriya24-max.vercel.app/
-
----
-
-### ✦ Build. Learn. Improve. Repeat.
+- Responsive navigation and project layouts
+- Featured ThermalGuard AI showcase
+- CSS-created conceptual project previews, explicitly labeled as visual previews
+- Click-triggered paw animation and scroll-reveal motion
+- Reduced-motion support and visible keyboard focus states
+- Custom paw favicon and app icons
